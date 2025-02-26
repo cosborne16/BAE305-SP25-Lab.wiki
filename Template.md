@@ -1,35 +1,23 @@
-# Laboratory Report for Lab 3 of BAE305 Spring 2024 
+# Laboratory Report for Lab 5 of BAE305 Spring 2024 
 
-# Lab 3 – Transistors as Switches
+# Lab 5
 
 *By: Chloe Osborne and Emily Mallory*
 
-**Submitted 2/1_/2025** 
+**Submitted 3/_/2025** 
 
 # Introduction/Summary 
 
 Description 
 
 # Materials/Testing Equipment 
+-
 
-- A Digital Multimeter 
-- A DC Power supply 
-- Resistors: 2.2Ω, 270Ω, 1kΩ 
-- A LED (any type) 
-- A sliding switch (from the Sparkfun inventor’s kit)-> we used a wire, taking it out and putting in back into the breadboard for on and off 
-- An electric motor (from the Sparkfun inventor's kit) 
-- A NTE 125 diode 
-- A 1kΩ trimmer potentiometer 
-- A TIP31C transistor
+> Picture 1;
 
-![image](https://github.com/user-attachments/assets/59985d22-0cc1-4650-a439-d932a24643a5)
-> Picture 1; Digital Multimeter 
+> Picture 2; 
 
-![image](https://github.com/user-attachments/assets/85e700c2-cb4a-4899-abbe-51467c618c86)
-> Picture 2; DC Power Supply
-
-![image](https://github.com/user-attachments/assets/87a82794-7fe0-425e-9bee-fffc900aed3c)
-> Picture 3; All other testing materials: resistors, LED, electric motor, NTE 125 diode, 1kΩ potentiometer, TIP31C transistor (no sliding switch)
+> Picture 3; 
 
 
 # Test Procedures
@@ -62,30 +50,24 @@ This lab is split into two different parts, Part 1 focusing on
 
 ### 1. The results obtained for step 1 of this lab are shown in the table below. 
 
-![image](https://github.com/user-attachments/assets/b0cb1bd2-3551-4877-9c69-a72d26db2f1e)
-> Table 1; Values of Resistors, they were measured and recorded, all fall within tolerance
+> Table 1; 
 
 
 ### 2. The results obtained for step 2 of this lab are shown in the table below. 
 
-![image](https://github.com/user-attachments/assets/29c9d05f-a001-4da1-ace7-d2a5a3434757)
-> Table 2; Voltage Drop 
+> Table 2;  
 
-At first, we did across without taking right side of LED up & got 18.45mA. Then we took it out then got 11.55mA 
 
 ### 3. The results obtained for step 3 of this lab are shown in the table below. 
 
-![image](https://github.com/user-attachments/assets/1ada7846-f158-4e98-b547-654c821f81b4)
-> Table 3;  Measurements on a circuit with an LED Connected Through a Transistor
+> Table 3;  
 
 ### 4. The results obtained for step 4 of this lab are shown below. 
 
-![image](https://github.com/user-attachments/assets/8e8e09bf-9dae-44a8-b718-3ec75f08083a)
-> Table 4; Controlling LED Current using a Transistor
+> Table 4; 
 
 ### 5. 
 
-![image](https://github.com/user-/assets/57b7e87d-8537-422c-a254-60fec114d7ee)
 > Table 5; 
 
 
